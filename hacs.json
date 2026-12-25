@@ -1,0 +1,6 @@
+{
+  "name": "TomTuT Mitsubishi Outlander Card",
+  "render_readme": true,
+  "homeassistant": "2024.1.0",
+  "filename": "mitsubishi-outlander-card.js"
+}
